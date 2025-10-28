@@ -1,7 +1,7 @@
 # Reconhecedor-de-dígitos-com-Pytorch
-Esse modelo de estudo, treina uma rede neural simples, que reconhece digítos (0-9) desenhados a mão (dataset MNIST), conecta com uma interface gráfica (Tkinter) para que o usuário possa desenhar o número.
+Esse modelo de estudo, treina uma rede neural simples, que reconhece digítos (0-9) desenhados a mão (dataset MNIST) e conecta com uma interface gráfica (Tkinter) para que o usuário possa desenhar o número.
 
-Então você pode desenhar um núemro com a interface gráfica do Tkinter, e no terminal, a rede neural vai adivinhar o número que você desenhou, através dos padrôes aprendidos.
+Então você pode desenhar um número com a interface gráfica do Tkinter, e no terminal, a rede neural vai adivinhar o número que você desenhou, através dos padrôes aprendidos.
 
 Como usar:
 
